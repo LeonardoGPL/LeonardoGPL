@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="160" viewBox="0 0 420 160" role="img" aria-label="GitHub Statistics: awaiting first workflow run">
+  <rect x="1" y="1" width="418" height="158" rx="10" fill="#0F172A" stroke="#30363D"/>
+  <text x="22" y="36" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#22D3EE">GitHub Statistics</text>
+  <path d="M22 54H398" stroke="#30363D"/>
+  <text x="22" y="83" font-family="Arial,sans-serif" font-size="13" fill="#F8FAFC">Awaiting first workflow run</text>
+  <text x="22" y="106" font-family="Arial,sans-serif" font-size="12" fill="#94A3B8">Public GitHub data will appear here.</text>
+</svg>
