@@ -1,92 +1,56 @@
-<h2 align="left">Olá! <img src="https://em-content.zobj.net/source/microsoft-teams/363/waving-hand_1f44b.png" height="30" alt="Hand"></h2>
+<p align="center">
+  <img src="./assets/banner.webp" width="100%" alt="Leonardo Gomes — Salesforce Developer. Coding, debugging and leveling up." />
+</p>
 
-###
+## 👋 About me
 
-<h2 align="left">Meu nome é Leonardo Gomes, tenho 23 anos e sou formado em Análise e Desenvolvimento de Sistemas. Estou iniciando uma Pós-Graduação em Arquitetura de Software e busco uma oportunidade na área de TI para aplicar e expandir minhas habilidades em desenvolvimento de software e tecnologia. Quero contribuir para projetos inovadores e desafiadores.</h2>
+Sou desenvolvedor Salesforce na **elera.**, formado em Análise e Desenvolvimento de Sistemas pela Facens e pós-graduando em Arquitetura de Software.
 
-###
-<!--
-<div align="center">
- <img src="https://github-readme-stats.vercel.app/api/top-langs?username=LeonardoGPL&locale=pt-br&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
+Comecei minha trajetória profissional em Quality Assurance (QA) e migrei para desenvolvimento Salesforce. Hoje atuo na implementação de soluções, automações, integrações e melhorias de sistemas, sempre buscando unir qualidade de software e boas práticas de desenvolvimento.
 
-###
--->
-<img align="right" height="180" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExN3dqNnVmODZ3YmpteDZncng2aDMyN3k5M2ZzcmRnejE5b3pmdjZyeSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/JqmupuTVZYaQX5s094/giphy.gif" alt="programming" />
+Gosto de entender como as coisas funcionam, investigar problemas e transformar desafios em soluções. Atualmente, também aprofundo meus conhecimentos em arquitetura de software, automação de testes e inteligência artificial.
 
-###
+## ☁️ Salesforce Ecosystem
 
-<h3 align="left">⚙️ Tecnologias:</h3>
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
+![Apex](https://img.shields.io/badge/Apex-0F172A?style=for-the-badge)
+![LWC](https://img.shields.io/badge/LWC-0F172A?style=for-the-badge)
+![SOQL](https://img.shields.io/badge/SOQL-0F172A?style=for-the-badge)
+![Flow](https://img.shields.io/badge/Salesforce_Flow-0F172A?style=for-the-badge)
+![REST](https://img.shields.io/badge/REST_APIs-0F172A?style=for-the-badge)
+![SOAP](https://img.shields.io/badge/SOAP-0F172A?style=for-the-badge)
 
-###
+## 💻 Tech Stack
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="35" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="35" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="35" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="35" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="35" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="35" alt="angularjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="35" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="35" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="35" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" height="35" alt="android logo"  />
-</div>
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,java,py,nodejs,angular,mysql,mongodb&theme=dark" alt="JavaScript, TypeScript, HTML, CSS, Java, Python, Node.js, Angular, MySQL, MongoDB" />
+</p>
 
-###
+## 🛠️ Development Tools
 
-<h3 align="left">🛠 Ferramentas:</h3>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" alt="Git, GitHub, VS Code, Postman" />
+</p>
 
-###
+`Salesforce CLI` · `Salesforce Inspector` · `Playwright` · `GitHub Actions`
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="35" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="35" alt="androidstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="35" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="35" alt="jupyter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="35" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="35" alt="arduino logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="35" alt="canva logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="35" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-plain.svg" height="35" alt="trello logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/salesforce/salesforce-original.svg" height="35" alt="salesforce logo"  />
-</div>
+## 🏔️ Trailhead Journey
 
-###
+**Trailhead Ranger** — aprendizado contínuo no ecossistema Salesforce.
 
-<h3 align="left">📞 Fique à vontade para entrar em Contato:</h3>
+[![Trailhead](https://img.shields.io/badge/Trailhead-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)](https://www.salesforce.com/trailblazer/leogomes15/)
 
-###
+## 📊 GitHub Activity
 
-<div align="left">
-  <a href="https://www.linkedin.com/in/leonardo-gpl/" target="_blank"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="linkedin logo"/>
-  <a href="mailto:leo.gomesleonel@gmail.com" target="_blank"><img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="gmail logo"  />
-  <a href="https://api.whatsapp.com/send/?phone=5515981357979&text=Ol%C3%A1%21+vim+pelo+GitHub&type=phone_number&app_absent=0" target="_blank"><img src="https://img.shields.io/static/v1?message=Whatsapp&logo=whatsapp&label=&color=25D366&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="whatsapp logo"  />
-  <a href="https://www.instagram.com/_leoproprio/" target="_blank"><img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="instagram logo"  />
-</div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/LeonardoGPL/LeonardoGPL/output/snake.svg" width="100%" alt="GitHub contribution snake animation" />
+</p>
 
-###
+## 🌐 Connect with me
 
-<br clear="both">
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leonardo-gpl/)
+[![Trailblazer](https://img.shields.io/badge/Trailblazer-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)](https://www.salesforce.com/trailblazer/leogomes15/)
 
-<img src="https://raw.githubusercontent.com/LeonardoGPL/LeonardoGPL/output/snake.svg" alt="Snake animation" />
+---
 
-###
+<p align="center"><i>Coding, debugging and leveling up.</i> ⚡</p>
